@@ -41,3 +41,43 @@ Total: 19 casos de uso
 
 ***
 
+#### 6. Protótipos de tela:
+ 
+**Tela de cadastro**
+
+<img align=center src=https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-1-psw-2021-1/blob/main/images/pages/signup.jpeg>
+
+***
+
+**Tela de perfil do usuário**
+<img align=center src=https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-1-psw-2021-1/blob/main/images/pages/user_profile.jpeg>
+
+***
+
+**Tela de perfil do Tatuador**
+<img align=center src=https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-1-psw-2021-1/blob/main/images/pages/professional_profile.jpeg>
+
+***
+
+**Tela do feed de fotos**
+
+<img align=center src=https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-1-psw-2021-1/blob/main/images/pages/feed.jpeg>
+
+***
+
+**Tela de publicação de fotos**
+
+<img align=center src=https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-1-psw-2021-1/blob/main/images/pages/publish_tattoo.jpeg>
+
+***
+
+**Tela de Pagamento**
+
+<img align=center src=https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-1-psw-2021-1/blob/main/images/pages/payment.jpeg>
+
+***
+
+**Tela de confirmação de pagamento**
+
+<img align=center src=https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-1-psw-2021-1/blob/main/images/pages/confirmation.jpeg>
+
