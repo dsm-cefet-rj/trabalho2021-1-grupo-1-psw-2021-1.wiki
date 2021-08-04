@@ -8,7 +8,7 @@ Manter follow tatuador | CRUD | CRUD | |
 Comprar Tatuagem | CRUD | CRUD | | CRUD | 
 Manter Tatuagem | | CRUD | CRUD | 
 Solicitar Histórico | R | R | | |
-Agendar Horário | CRUD | CRUD | |
+Agendar Horário | CRUD | RU | |
 
 ***
 
