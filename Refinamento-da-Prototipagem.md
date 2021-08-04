@@ -16,12 +16,12 @@ Agendar Horário | CRUD | CRUD | |
 
 Funcionalidade / Perfil | Cliente | Tatuador
 :------: | :------: | :------: 
-Manter Favorito de tatuagem | X | X |
+Manter Favorito de tatuagem | X | 
 Manter follow tatuador | X | X |
 Comprar Tatuagem | X |
 Manter Tatuagem | | X | 
 Solicitar Histórico | X | X |
-Agendar Horário | X | X | 
+Agendar Horário | X | 
 
 # 2. Priorização dos Requisitos 
 1. Manter tatuagem - Todos os requisitos do sistema se apoiam nesse paradigma, por conta disso, a principal funcionalidade da aplicação é a ação de conseguir administrar as fotos das tatuagens.
