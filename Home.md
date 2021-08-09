@@ -10,7 +10,7 @@
 >
 >### [Resultado de orçamentos - Google ADS](https://ads.google.com/intl/pt-BR_br/home/pricing/)
 >
->Utilizamos um site fictício do tatuando, pois consideramos a rede social também como um sistema de vitrine e obtemos o orçamento de R$ 9,90 médio diário, com o valor total mensal de R$ 301,00 obtendo de 540 a 660 cliques.
+>utilizamos a plataforma do Google e consideramos um site fictício e obtivemos o orçamento de R$ 9,90 médio diário, com o valor total mensal de R$ 301,00 obtendo de 540 a 660 cliques.
 >
 >### Ganho médio do site com uma determinada porcentagem em cada tatuagem
 >
