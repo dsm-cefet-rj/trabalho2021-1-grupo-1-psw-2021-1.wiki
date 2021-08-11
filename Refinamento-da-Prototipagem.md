@@ -33,10 +33,10 @@ Agendar Horário | X |
 7. Cancelar compra
 8. Reagendar horário
 9. Favoritar tatuagem
-10. Seguir tatuador
-11. Desfavoritar tatuagem
-12. Unfollow tatuador
-13. Solicitar histórico
+ 10. Seguir tatuador
+ 11. Desfavoritar tatuagem
+ 12. Unfollow tatuador
+ 13. Solicitar histórico
 
 
 
