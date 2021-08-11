@@ -3,10 +3,10 @@
    ## 1.1 Matriz CRUD
 Funcionalidade / Entidade de Domínio | Cliente | Tatuador | Arte | Compra
 :------: | :------: | :------: | :------: | :------:
-Manter Favorito de tatuagem | CRUD | CRUD | | |
-Manter follow tatuador | CRUD | CRUD | |
-Comprar Tatuagem | CRUD | CRUD | | CRUD | 
-Manter Tatuagem | | CRUD | CRUD | 
+Manter Favorito de tatuagem | CR | R | | |
+Manter follow tatuador | CR | CR | |
+Comprar Tatuagem | CRUD |  | | CRUD | 
+Manter Tatuagem | | CRUD | R | 
 Solicitar Histórico | R | R | | |
 Agendar Horário | CRUD | RU | |
 
