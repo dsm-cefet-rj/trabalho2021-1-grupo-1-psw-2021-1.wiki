@@ -5,8 +5,8 @@ Funcionalidade / Entidade de Domínio | Cliente | Tatuador | Arte | Compra
 :------: | :------: | :------: | :------: | :------:
 Manter Favorito de tatuagem | CR | R | | |
 Manter follow tatuador | CR | CR | |
-Comprar Tatuagem | CRD |  | | R | 
-Manter Tatuagem | | CRUD | R | 
+Comprar Tatuagem | CRD | R | | R | 
+Manter Tatuagem | R | CRUD | R | 
 Solicitar Histórico | R | R | | |
 Agendar Horário | CRD | RU | |
 
@@ -25,18 +25,20 @@ Agendar Horário | X |
 
 # 2. Priorização dos Requisitos 
 1. Criar Tatuagem
-2. Criar compra
-3. Agendar horário
-4. Atualizar tatuagem
-5. Atualizar compra
-6. Apagar tatuagem
-7. Cancelar compra
-8. Reagendar horário
-9. Favoritar tatuagem
- 10. Seguir tatuador
- 11. Desfavoritar tatuagem
- 12. Unfollow tatuador
- 13. Solicitar histórico
+2. Ver tatuagem
+3. Criar compra
+4. Ver compra
+5. Agendar horário
+6. Atualizar tatuagem
+7. Ver agendamento
+8. Apagar tatuagem
+9. Cancelar compra
+10. Reagendar horário
+11. Favoritar tatuagem
+12. Seguir tatuador
+13. Desfavoritar tatuagem
+14. Unfollow tatuador
+15. Solicitar histórico
 
 
 
