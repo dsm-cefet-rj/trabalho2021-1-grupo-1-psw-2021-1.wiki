@@ -30,7 +30,7 @@ Funcionalidade / Perfil | Cliente | Tatuador
 Criar Tatuagem |  | X |
 Ver tatuagem | X | X |
 Criar compra | X |  |
-Ver compra | X |  |
+Ver compra | X | X |
 Agendar horário | X |  |
 Atualizar tatuagem |  | X |
 Ver agendamento | X | X |
@@ -42,8 +42,8 @@ Seguir tatuador | X |  |
 Desfavoritar tatuagem | X |  |
 Unfollow tatuador | X |  |
 Ver favoritos | X |  |
-Ver follows | X |  |
-Solicitar histórico | X |  |
+Ver follows | X | X |
+Solicitar histórico | X | X |
 
 # 2. Priorização dos Requisitos 
 1. Criar Tatuagem
