@@ -27,12 +27,23 @@ Solicitar histórico | R | R | | |
 
 Funcionalidade / Perfil | Cliente | Tatuador
 :------: | :------: | :------: 
-Manter Favorito de tatuagem | X | 
-Manter follow tatuador | X | X |
-Comprar Tatuagem | X |
-Manter Tatuagem | | X | 
-Solicitar Histórico | X | X |
-Agendar Horário | X | 
+Criar Tatuagem |  | X |
+Ver tatuagem | X | X |
+Criar compra | X |  |
+Ver compra | X |  |
+Agendar horário | X |  |
+Atualizar tatuagem |  | X |
+Ver agendamento | X | X |
+Apagar tatuagem |  | X |
+Cancelar compra | X |  |
+Reagendar horário | X |  |
+Favoritar tatuagem | X |  |
+Seguir tatuador | X |  |
+Desfavoritar tatuagem | X |  |
+Unfollow tatuador | X |  |
+Ver favoritos | X |  |
+Ver follows | X |  |
+Solicitar histórico | X |  |
 
 # 2. Priorização dos Requisitos 
 1. Criar Tatuagem
