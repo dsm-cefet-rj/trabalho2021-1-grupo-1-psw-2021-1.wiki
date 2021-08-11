@@ -5,10 +5,10 @@ Funcionalidade / Entidade de Domínio | Cliente | Tatuador | Arte | Compra
 :------: | :------: | :------: | :------: | :------:
 Manter Favorito de tatuagem | CR | R | | |
 Manter follow tatuador | CR | CR | |
-Comprar Tatuagem | CRUD |  | | CRUD | 
+Comprar Tatuagem | CRD |  | | R | 
 Manter Tatuagem | | CRUD | R | 
 Solicitar Histórico | R | R | | |
-Agendar Horário | CRUD | RU | |
+Agendar Horário | CRD | RU | |
 
 ***
 
@@ -24,10 +24,20 @@ Solicitar Histórico | X | X |
 Agendar Horário | X | 
 
 # 2. Priorização dos Requisitos 
-1. Manter tatuagem - Todos os requisitos do sistema se apoiam nesse paradigma, por conta disso, a principal funcionalidade da aplicação é a ação de conseguir administrar as fotos das tatuagens.
-2. Comprar Tatuagem - Estando completa a primeira parte, o profissional deve ser capaz de conseguir vender o trabalho apresentado para os clientes.
-3. Manter Favorito de Tatuagem - Com isso, o sistema será capaz de entender o tipo de tatuagem que o cliente e o tatuador querem realizar, assim possibilitando uma chegada mais rápida ao fim do processo (compra e por sua vez o agendamento do horário) 
-4. Manter follow tatuador - Assim como o item anterior, este permite ao sistema entender os interesses do cliente e do tatuador e assim deixar as duas entidades mais próximas do final do fluxo. 
-5. Solicitar histórico - Por meio deste, tanto o cliente como o tatuador podem consultar o total de ganho ou gastos do mês. Tendo assim uma análise mais aprofundada e algumas estatísticas também.
+1. Criar Tatuagem
+2. Criar compra
+3. Agendar horário
+4. Atualizar tatuagem
+5. Atualizar compra
+6. Apagar tatuagem
+7. Cancelar compra
+8. Reagendar horário
+9. Favoritar tatuagem
+10. Seguir tatuador
+11. Desfavoritar tatuagem
+12. Unfollow tatuador
+13. Solicitar histórico
+
+
 
 
