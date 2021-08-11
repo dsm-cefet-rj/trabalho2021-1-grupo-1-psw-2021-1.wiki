@@ -10,7 +10,7 @@ Ver compra | R | R | | |
 Agendar horário | C |  | | | 
 Atualizar tatuagem |  | U | U | |
 Ver agendamento | R | R | | |
-Apagar tatuagem |  | D | | |
+Apagar tatuagem |  | D | D | |
 Cancelar compra | D |  | | D |
 Reagendar horário | U |  | | |
 Favoritar tatuagem | C | | | |
