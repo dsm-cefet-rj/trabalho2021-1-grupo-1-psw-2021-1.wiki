@@ -12,11 +12,13 @@ Atualizar tatuagem |  | U | U | |
 Ver agendamento | R | R | | |
 Apagar tatuagem |  | D | D | |
 Cancelar compra | D |  | | D |
-Reagendar horário | U |  | | |
+Reagendar horário | U |  | | U |
 Favoritar tatuagem | C | | | |
 Seguir tatuador | C | C | | |
 Desfavoritar tatuagem | D |  | | |
 Unfollow tatuador | D | D | | |
+Ver favoritos | R | R | | |
+Ver follows | R | R | | |
 Solicitar histórico | R | R | | |
 
 ***
@@ -47,7 +49,9 @@ Agendar Horário | X |
 12. Seguir tatuador
 13. Desfavoritar tatuagem
 14. Unfollow tatuador
-15. Solicitar histórico
+15. Ver favoritos
+16. Ver follows
+17. Solicitar histórico
 
 
 
