@@ -26,3 +26,6 @@
 > * Software de Acompanhamento do Projeto (Project Libre) 
 > * Software de versionamento de código (Git)
 > * Garantia de qualidade (Diagrama de causa-efeito)
+
+***
+[Planilha de Orçamento - Tatuando](https://docs.google.com/spreadsheets/d/1w4ziXZnsbWEmso9HkxcYSBPTRRCbdJ_0ScmzDCGOlbM/edit?usp=sharing)
