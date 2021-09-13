@@ -1,8 +1,8 @@
 **N° do risco**|**Categoria do risco**|**Descrição do risco**|**Probabilidade**|**Tempo**|**Custo**|**Estratégia para gerenciar o risco**|**Plano de ação**
 :-----: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----:
-1 | Técnico | Não conseguir resolver algum bug encontrado no sistema | 0,5 | >4 dias | R$ 14.506,56 | Mitigar | 1 - Ter um tempo habil para o melhor entendimento do problema para encontrar uma solução;<br>2 - Revisar o código sempre que fizer algo novo para compreender melhor o funcionamento e não adicionar nenhum bug;<br>3 - Desistir da implementação e tentar uma nova abordagem.
-2 | Recursos humanos | Documentação de usuário | 0,3 | >2 dias | R$ 7.253,28 | Mitigar | 1 - Estabelecer com os membros um aviso prévio para caso necessite sair do projeto;<br>2 - Entrar em contato com outras equipes para conseguir realocar pessoal para suprir a saida;<br>3 - Remanejar alguem de outra area para finalizar o trabalho da pessoa que saiu.
-3 | Recursos humanos | Documentação de Sistema | 0,7 | >3 dias | R$ 10.879,92 | Mitigar | 1 - Criar um plano de contingencia para provaveis erros;<br>2 - Possibilidade de trabalho a distancia; 3 - Remanejar esforços e reavaliar as informações recebidas.
-4 | Recursos humanos | Aceitação final | 0,2 | >2 dias | R$ 7.253,28 | Mitigar | 1 - Criar um plano de comunicação.
-5 | Recursos humanos | Atraso na entrega | 0,3 | >2 dias | R$ 7.253,28 | Mitigar | 1 - Reorganizar o tempo de entrega e demanda com o(s) membro(s) envolvido(s).
-|||||TOTAL:|R$ 47.146,32
+1 | Técnico | Não conseguir resolver algum bug encontrado no sistema | 0,5 | >4 dias | R$ 842,08 | Mitigar | 1 - Ter um tempo habil para o melhor entendimento do problema para encontrar uma solução;<br>2 - Revisar o código sempre que fizer algo novo para compreender melhor o funcionamento e não adicionar nenhum bug;<br>3 - Desistir da implementação e tentar uma nova abordagem.
+2 | Recursos humanos | Documentação de usuário | 0,3 | >2 dias | R$ 533,28 | Mitigar | 1 - Estabelecer com os membros um aviso prévio para caso necessite sair do projeto;<br>2 - Entrar em contato com outras equipes para conseguir realocar pessoal para suprir a saida;<br>3 - Remanejar alguem de outra area para finalizar o trabalho da pessoa que saiu.
+3 | Recursos humanos | Documentação de Sistema | 0,7 | >3 dias | R$ 799,92 | Mitigar | 1 - Criar um plano de contingencia para provaveis erros;<br>2 - Possibilidade de trabalho a distancia; 3 - Remanejar esforços e reavaliar as informações recebidas.
+4 | Recursos humanos | Aceitação final | 0,2 | >2 dias | R$ 533,28 | Mitigar | 1 - Criar um plano de comunicação.
+5 | Recursos humanos | Atraso na entrega | 0,3 | >2 dias | R$ 533,28 | Mitigar | 1 - Reorganizar o tempo de entrega e demanda com o(s) membro(s) envolvido(s).
+|||||TOTAL:|R$ 2.399,76
