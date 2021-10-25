@@ -1,0 +1,2 @@
+![](https://cdn.discordapp.com/attachments/874407441989783552/902004430679998464/Formulario_de_licoes_aprendidas-1.jpg)
+![](https://cdn.discordapp.com/attachments/874407441989783552/902004446538649640/Formulario_de_licoes_aprendidas-2.jpg)
